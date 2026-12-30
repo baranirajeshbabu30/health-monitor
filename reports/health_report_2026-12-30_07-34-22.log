@@ -1,0 +1,30 @@
+================================
+       SERVER HEALTH REPORT
+================================
+Date: Wed Dec 30 07:34:22 UTC 2026
+Hostname: abe7bfb5567a
+
+--- DISK USAGE ---
+Filesystem      Size  Used Avail Use% Mounted on
+overlay         453G  6.2G  423G   2% /
+PASS: Disk usage is 2%
+
+--- MEMORY USAGE ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       537Mi       6.8Gi       580Ki       544Mi       7.2Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+--- SERVICE CHECK ---
+PASS: nginx is running
+
+--- PORT CHECK ---
+PASS: Port 80 is listening
+
+--- LOG ARCHIVING ---
+Archived: logs/server_old.log
+Log archive check completed
+
+================================
+FINAL STATUS: PASS
+Report saved to: reports/health_report_2026-12-30_07-34-22.log
+================================
